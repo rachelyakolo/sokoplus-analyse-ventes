@@ -1,0 +1,23 @@
+DEFINE
+    MEASURE _Mesures[CA Net] = SUM(ventes[ca_net])
+    MEASURE _Mesures[CA Brut] = SUM(ventes[ca_brut])
+    MEASURE _Mesures[Remises] = SUM(ventes[montant_remise])
+    MEASURE _Mesures[Marge Brute] = SUM(ventes[marge_brute])
+    MEASURE _Mesures[Nb Commandes] = DISTINCTCOUNT(ventes[commande_id])
+    MEASURE _Mesures[Clients Actifs] = DISTINCTCOUNT(ventes[client_id])
+    MEASURE _Mesures[Taux de Marge] = DIVIDE([Marge Brute], [CA Net])
+    MEASURE _Mesures[Taux de Remise] = DIVIDE([Remises], [CA Brut])
+    MEASURE _Mesures[Panier Moyen] = DIVIDE([CA Net], [Nb Commandes])
+    MEASURE _Mesures[CA N-1] = CALCULATE([CA Net], SAMEPERIODLASTYEAR(Calendrier[Date]))
+    MEASURE _Mesures[Taux de Marge N-1] = CALCULATE([Taux de Marge], SAMEPERIODLASTYEAR(Calendrier[Date]))
+    MEASURE _Mesures[Évol CA %] = DIVIDE([CA Net] - [CA N-1], [CA N-1])
+    MEASURE _Mesures[Écart Taux de Marge (pts)] = IF(NOT ISBLANK([Taux de Marge N-1]), ([Taux de Marge] - [Taux de Marge N-1]) * 100)
+    MEASURE _Mesures[Objectif CA] = SUM(objectifs[objectif_ca])
+    MEASURE _Mesures[Atteinte Objectif %] = DIVIDE([CA Net], [Objectif CA])
+
+EVALUATE
+    SUMMARIZECOLUMNS(
+        Calendrier[Annee],
+        "CA Net", [CA Net],
+        "Taux de Marge", [Taux de Marge]
+    )

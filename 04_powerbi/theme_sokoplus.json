@@ -1,0 +1,33 @@
+{
+  "name": "SokoPlus",
+  "dataColors": ["#1B4DFF", "#FF7A45", "#00C48C", "#F2B705", "#0B0D12", "#8D99AE", "#7FA0FF", "#FFB591"],
+  "background": "#FFFFFF",
+  "foreground": "#0B0D12",
+  "tableAccent": "#1B4DFF",
+  "good": "#00C48C",
+  "neutral": "#F2B705",
+  "bad": "#FF7A45",
+  "maximum": "#0B0D12",
+  "center": "#1B4DFF",
+  "minimum": "#F7F6F3",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#0B0D12" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#0B0D12" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#4A4D57" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#1B4DFF" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E4E2DC" } }, "radius": 8 }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F7F6F3" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
