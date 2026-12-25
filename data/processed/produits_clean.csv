@@ -1,0 +1,49 @@
+produit_id,nom_produit,categorie,prix_achat,prix_vente,fournisseur
+P101,Riz parfumé 25 kg,Alimentaire,19.54,24.00,TechSun
+P102,Huile végétale 5 L,Alimentaire,7.95,9.50,TechSun
+P103,Sucre en poudre 1 kg,Alimentaire,1.08,1.30,TechSun
+P104,Lait en poudre 400 g,Alimentaire,3.46,4.20,SinoTrade Africa
+P105,Farine de blé 50 kg,Alimentaire,31.27,38.00,SinoTrade Africa
+P106,Spaghetti 500 g,Alimentaire,0.76,0.90,TechSun
+P107,Sardines à l'huile 125 g,Alimentaire,0.68,0.80,TechSun
+P108,Tomate concentrée 400 g,Alimentaire,0.90,1.10,SinoTrade Africa
+P109,Cube d'assaisonnement x100,Alimentaire,2.93,3.50,SinoTrade Africa
+P110,Haricots secs 5 kg,Alimentaire,5.74,7.00,SinoTrade Africa
+P111,Café soluble 200 g,Alimentaire,4.69,5.50,SinoTrade Africa
+P112,Thé vert 250 g,Alimentaire,2.04,2.40,Local Agro
+P113,"Eau minérale 1,5 L x6",Boissons,2.52,3.20,AfriDistrib
+P114,Jus d'ananas 1 L,Boissons,1.43,1.80,Local Agro
+P115,Soda cola 33 cl x24,Boissons,7.03,9.00,AfriDistrib
+P116,Boisson énergisante 25 cl x24,Boissons,11.13,14.00,SinoTrade Africa
+P117,Jus de bissap 1 L,Boissons,1.24,1.60,Local Agro
+P118,Lait UHT 1 L x6,Boissons,5.02,6.50,TechSun
+P119,Eau minérale 50 cl x12,Boissons,2.31,3.00,AfriDistrib
+P120,Malt 33 cl x24,Boissons,8.44,11.00,SinoTrade Africa
+P121,Savon de ménage x10,Hygiène & Entretien,2.16,3.00,AfriDistrib
+P122,Détergent en poudre 5 kg,Hygiène & Entretien,6.09,8.50,Local Agro
+P123,Dentifrice 75 ml,Hygiène & Entretien,0.87,1.20,SinoTrade Africa
+P124,Papier toilette x12,Hygiène & Entretien,2.80,4.00,TechSun
+P125,Eau de javel 1 L,Hygiène & Entretien,0.65,0.90,SinoTrade Africa
+P126,Gel douche 500 ml,Hygiène & Entretien,1.86,2.60,Import Global SARL
+P127,Couches bébé x40,Hygiène & Entretien,6.71,9.50,Import Global SARL
+P128,Serviettes hygiéniques x10,Hygiène & Entretien,1.09,1.50,TechSun
+P129,Insecticide 400 ml,Hygiène & Entretien,2.30,3.20,Local Agro
+P130,Lessive liquide 3 L,Hygiène & Entretien,4.98,7.00,TechSun
+P131,"Bouilloire électrique 1,7 L",Petit électroménager,12.38,18.00,Local Agro
+P132,"Mixeur 1,5 L",Petit électroménager,22.90,32.00,Import Global SARL
+P133,Fer à repasser,Petit électroménager,10.69,15.00,SinoTrade Africa
+P134,Ventilateur sur pied,Petit électroménager,24.66,35.00,AfriDistrib
+P135,Réchaud à gaz 2 feux,Petit électroménager,19.42,28.00,Import Global SARL
+P136,"Cuiseur à riz 1,8 L",Petit électroménager,21.56,30.00,SinoTrade Africa
+P137,Glacière 25 L,Petit électroménager,15.46,22.00,Local Agro
+P138,Plaque chauffante,Petit électroménager,13.94,20.00,AfriDistrib
+P139,Lampe solaire LED,Électronique,9.22,12.00,Local Agro
+P140,Power bank 20 000 mAh,Électronique,14.10,19.00,Import Global SARL
+P141,Écouteurs Bluetooth,Électronique,12.14,16.00,AfriDistrib
+P142,Téléphone basique double SIM,Électronique,16.32,22.00,SinoTrade Africa
+P143,Smartphone entrée de gamme,Électronique,70.23,95.00,SinoTrade Africa
+P144,Kit solaire 50 W,Électronique,91.08,120.00,AfriDistrib
+P145,Multiprise parafoudre,Électronique,6.64,9.00,TechSun
+P146,Ampoule LED x4,Électronique,3.75,5.00,SinoTrade Africa
+P147,Radio FM rechargeable,Électronique,10.55,14.00,AfriDistrib
+P148,Câble USB-C x3,Électronique,2.94,4.00,Import Global SARL
