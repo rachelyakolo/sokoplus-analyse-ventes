@@ -1,0 +1,901 @@
+client_id,nom_client,type_client,ville,pays,date_inscription
+C1001,Ets Ilunga Express,Boutique,Yaoundé,Cameroun,2024-12-01
+C1002,Maison Tshibanda,Boutique,Dakar,Sénégal,2024-02-02
+C1003,Ets Kabila,Boutique,Dakar,Sénégal,2026-06-09
+C1004,Maison Okemba Market,Boutique,Dakar,Sénégal,2025-11-08
+C1005,Ets Kpodar Market,Boutique,Kinshasa,RDC,2026-03-19
+C1006,Groupe Nguema Center,Grossiste,Dakar,Sénégal,2025-07-08
+C1007,Maison Diop & Fils,Boutique,Yaoundé,Cameroun,2025-06-12
+C1008,Supérette Agbodjan,Supermarché,Brazzaville,Congo,2024-12-11
+C1009,Supérette Agbodjan,Supermarché,Kinshasa,RDC,2023-08-20
+C1010,Hôtel Atangana Frères,Hôtel-Restaurant,Libreville,Gabon,2023-07-10
+C1011,Supermarché Amedzro & Fils,Supermarché,Lomé,Togo,2024-10-31
+C1012,Supérette Essono Frères,Supermarché,Kinshasa,RDC,2025-11-24
+C1013,Maison Fall Center,Boutique,Yaoundé,Cameroun,2025-07-20
+C1014,Supermarché Bongo,Supermarché,Lomé,Togo,2024-11-02
+C1015,Supérette Atangana,Supermarché,Brazzaville,Congo,2023-11-04
+C1016,Ets Owono Center,Boutique,Kinshasa,RDC,2024-04-25
+C1017,Restaurant Atangana Center,Hôtel-Restaurant,Yaoundé,Cameroun,2023-02-02
+C1018,Supermarché Kouassi Center,Supermarché,Kinshasa,RDC,2025-07-11
+C1019,Restaurant Kpodar Frères,Hôtel-Restaurant,Dakar,Sénégal,2023-09-12
+C1020,Supérette Mbala,Supermarché,Kinshasa,RDC,2026-03-24
+C1021,Supermarché Mutombo,Supermarché,Brazzaville,Congo,2023-09-17
+C1022,Restaurant Ayissi,Hôtel-Restaurant,Brazzaville,Congo,2023-12-30
+C1023,Alimentation Mutombo Center,Boutique,Brazzaville,Congo,2024-11-09
+C1024,Alimentation Ondo Plus,Non renseigné,Yaoundé,Cameroun,2022-10-01
+C1025,Alimentation Agbodjan Express,Boutique,Lomé,Togo,2023-05-13
+C1026,Maison Ilunga & Fils,Boutique,Dakar,Sénégal,2026-03-31
+C1027,Hôtel Ondo,Hôtel-Restaurant,Kinshasa,RDC,2023-08-04
+C1028,Boutique Kabila Market,Boutique,Kinshasa,RDC,2024-09-15
+C1029,Alimentation Nguema Express,Boutique,Libreville,Gabon,2025-06-22
+C1030,Supérette Ngoma & Fils,Supermarché,Brazzaville,Congo,2025-04-11
+C1031,Alimentation Ndiaye,Boutique,Libreville,Gabon,2023-10-31
+C1032,Ets Nguema Express,Boutique,Yaoundé,Cameroun,2023-03-08
+C1033,Alimentation Moukagni Center,Boutique,Dakar,Sénégal,2024-12-10
+C1034,Maison Sow Plus,Boutique,Kinshasa,RDC,2023-10-11
+C1035,Maison Massamba Frères,Boutique,Yaoundé,Cameroun,2025-10-05
+C1036,Boutique Agbodjan,Boutique,Kinshasa,RDC,2026-04-08
+C1037,Boutique Owono & Fils,Boutique,Kinshasa,RDC,2023-04-13
+C1038,Hôtel Ilunga,Hôtel-Restaurant,Brazzaville,Congo,2023-12-24
+C1039,Alimentation Mbala Market,Boutique,Dakar,Sénégal,2022-09-23
+C1040,Alimentation Mensah Center,Boutique,Brazzaville,Congo,2025-11-16
+C1041,Boutique Ngoma Plus,Boutique,Libreville,Gabon,2022-12-25
+C1042,Maison Ekotto & Fils,Boutique,Dakar,Sénégal,2022-11-15
+C1043,Alimentation Bongo & Fils,Boutique,Brazzaville,Congo,2025-01-06
+C1044,Ets Sow Market,Boutique,Dakar,Sénégal,2022-09-03
+C1045,Ets Mbala Frères,Boutique,Kinshasa,RDC,2023-09-25
+C1046,Restaurant Mensah Express,Hôtel-Restaurant,Kinshasa,RDC,2022-07-24
+C1047,Hôtel Ngoma Market,Hôtel-Restaurant,Brazzaville,Congo,2025-08-29
+C1048,Ets Ondo Frères,Boutique,Dakar,Sénégal,2025-12-02
+C1049,Maison Diop & Fils,Boutique,Kinshasa,RDC,2022-10-29
+C1050,Restaurant Owono Market,Non renseigné,Kinshasa,RDC,2026-06-10
+C1051,Supérette Atangana Market,Supermarché,Dakar,Sénégal,2023-06-30
+C1052,Groupe Ayissi,Grossiste,Dakar,Sénégal,2024-09-26
+C1053,Restaurant Kpodar & Fils,Hôtel-Restaurant,Yaoundé,Cameroun,2026-04-27
+C1054,Dépôt Nguema Market,Grossiste,Dakar,Sénégal,2023-03-06
+C1055,Alimentation Lawson Frères,Boutique,Libreville,Gabon,2026-04-29
+C1056,Maison Ngoma Express,Boutique,Kinshasa,RDC,2025-10-26
+C1057,Ets Ngoma Frères,Boutique,Brazzaville,Congo,2023-10-17
+C1058,Ets Mbala Center,Boutique,Dakar,Sénégal,2024-07-15
+C1059,Groupe Nguema & Fils,Grossiste,Kinshasa,RDC,2023-10-20
+C1060,Boutique Ayissi Market,Boutique,Kinshasa,RDC,2022-10-28
+C1061,Comptoir Massamba,Grossiste,Kinshasa,RDC,2025-06-28
+C1062,Comptoir Atangana Market,Grossiste,Dakar,Sénégal,2024-01-23
+C1063,Groupe Lawson Market,Grossiste,Libreville,Gabon,2023-01-11
+C1064,Supérette Ilunga Center,Supermarché,Yaoundé,Cameroun,2022-10-31
+C1065,Hôtel Nguema,Hôtel-Restaurant,Dakar,Sénégal,2025-08-23
+C1066,Supérette Sarr,Supermarché,Kinshasa,RDC,2026-06-25
+C1067,Boutique Essono Center,Boutique,Dakar,Sénégal,2023-06-23
+C1068,Alimentation Amedzro Center,Boutique,Yaoundé,Cameroun,2023-01-28
+C1069,Alimentation Agbodjan & Fils,Boutique,Yaoundé,Cameroun,2024-03-01
+C1070,Maison Ayissi Center,Boutique,Yaoundé,Cameroun,2025-06-21
+C1071,Alimentation Ekotto Center,Boutique,Libreville,Gabon,2025-09-18
+C1072,Alimentation Moukagni Express,Boutique,Kinshasa,RDC,2024-10-09
+C1073,Hôtel Sarr Plus,Hôtel-Restaurant,Dakar,Sénégal,2024-05-28
+C1074,Supermarché Ekotto,Supermarché,Kinshasa,RDC,2022-10-22
+C1075,Ets Lawson Center,Boutique,Dakar,Sénégal,2023-12-01
+C1076,Supermarché Nguema & Fils,Supermarché,Libreville,Gabon,2024-04-02
+C1077,Supérette Moukagni Center,Non renseigné,Brazzaville,Congo,2024-11-04
+C1078,Groupe Ondo,Grossiste,Brazzaville,Congo,2023-06-07
+C1079,Maison Ondo Market,Boutique,Kinshasa,RDC,2022-09-29
+C1080,Maison Mabiala Center,Boutique,Yaoundé,Cameroun,2025-01-21
+C1081,Boutique Diop Market,Boutique,Yaoundé,Cameroun,2025-03-16
+C1082,Boutique Ekotto Express,Boutique,Dakar,Sénégal,2026-06-28
+C1083,Boutique Mabiala Market,Boutique,Kinshasa,RDC,2024-10-02
+C1084,Alimentation Kabila Plus,Boutique,Lomé,Togo,2023-11-22
+C1085,Restaurant Ayissi Center,Hôtel-Restaurant,Kinshasa,RDC,2026-02-05
+C1086,Restaurant Tshibanda Market,Hôtel-Restaurant,Kinshasa,RDC,2023-07-10
+C1087,Boutique Ba,Boutique,Lomé,Togo,2024-06-14
+C1088,Dépôt Ngoma Frères,Grossiste,Dakar,Sénégal,2023-12-29
+C1089,Comptoir Ondo Express,Non renseigné,Kinshasa,RDC,2022-07-22
+C1090,Boutique Ndiaye Frères,Boutique,Libreville,Gabon,2023-07-03
+C1091,Boutique Nguema Market,Boutique,Brazzaville,Congo,2026-08-19
+C1092,Groupe Mbala,Grossiste,Kinshasa,RDC,2023-03-15
+C1093,Boutique Ayissi,Boutique,Dakar,Sénégal,2024-03-05
+C1094,Boutique Mutombo Market,Boutique,Kinshasa,RDC,2023-12-22
+C1095,Hôtel Mensah Plus,Hôtel-Restaurant,Kinshasa,RDC,2023-02-10
+C1096,Alimentation Mutombo Plus,Boutique,Libreville,Gabon,2026-05-12
+C1097,Maison Atangana Plus,Boutique,Dakar,Sénégal,2022-12-30
+C1098,Maison Ndiaye Plus,Boutique,Kinshasa,RDC,2025-02-15
+C1099,Boutique Ayissi Market,Boutique,Yaoundé,Cameroun,2026-07-03
+C1100,Supérette Ilunga Market,Supermarché,Lomé,Togo,2023-04-14
+C1101,Restaurant Nguema,Hôtel-Restaurant,Kinshasa,RDC,2023-07-27
+C1102,Maison Fall Market,Boutique,Kinshasa,RDC,2022-10-20
+C1103,Groupe Ba,Grossiste,Dakar,Sénégal,2024-03-23
+C1104,Boutique Massamba & Fils,Boutique,Kinshasa,RDC,2025-10-24
+C1105,Boutique Lawson Plus,Boutique,Yaoundé,Cameroun,2023-12-03
+C1106,Supermarché Bongo & Fils,Supermarché,Libreville,Gabon,2023-03-29
+C1107,Hôtel Fall Frères,Hôtel-Restaurant,Libreville,Gabon,2023-06-03
+C1108,Maison Nguema Market,Boutique,Lomé,Togo,2026-07-16
+C1109,Alimentation Nguema Plus,Boutique,Kinshasa,RDC,2024-11-27
+C1110,Comptoir Sarr,Grossiste,Dakar,Sénégal,2026-03-11
+C1111,Alimentation Okemba Market,Boutique,Lomé,Togo,2024-04-10
+C1112,Hôtel Atangana,Hôtel-Restaurant,Lomé,Togo,2024-02-24
+C1113,Supermarché Ondo,Supermarché,Lomé,Togo,2025-06-18
+C1114,Boutique Ilunga & Fils,Boutique,Dakar,Sénégal,2025-12-25
+C1115,Dépôt Nguema,Grossiste,Kinshasa,RDC,2023-03-29
+C1116,Restaurant Lawson Center,Hôtel-Restaurant,Yaoundé,Cameroun,2025-10-18
+C1117,Supermarché Amedzro & Fils,Supermarché,Yaoundé,Cameroun,2023-09-08
+C1118,Alimentation Tshibanda Express,Non renseigné,Kinshasa,RDC,2025-05-19
+C1119,Alimentation Essono Frères,Boutique,Kinshasa,RDC,2024-07-14
+C1120,Restaurant Sow,Hôtel-Restaurant,Kinshasa,RDC,2024-01-01
+C1121,Restaurant Mensah & Fils,Hôtel-Restaurant,Yaoundé,Cameroun,2022-07-28
+C1122,Alimentation Fall Frères,Boutique,Lomé,Togo,2025-04-08
+C1123,Dépôt Bongo Center,Grossiste,Dakar,Sénégal,2022-11-30
+C1124,Restaurant Massamba,Hôtel-Restaurant,Dakar,Sénégal,2024-01-02
+C1125,Restaurant Mensah Plus,Hôtel-Restaurant,Yaoundé,Cameroun,2023-07-03
+C1126,Supérette Mutombo,Supermarché,Lomé,Togo,2023-01-07
+C1127,Ets Kabila,Boutique,Brazzaville,Congo,2026-02-09
+C1128,Supermarché Ndiaye & Fils,Supermarché,Dakar,Sénégal,2026-05-03
+C1129,Hôtel Ba & Fils,Hôtel-Restaurant,Lomé,Togo,2023-05-26
+C1130,Supérette Essono,Supermarché,Lomé,Togo,2025-06-14
+C1131,Supérette Mensah Frères,Supermarché,Yaoundé,Cameroun,2023-11-25
+C1132,Boutique Mbala,Boutique,Dakar,Sénégal,2024-03-01
+C1133,Hôtel Atangana Plus,Hôtel-Restaurant,Dakar,Sénégal,2022-07-30
+C1134,Restaurant Atangana,Hôtel-Restaurant,Lomé,Togo,2023-01-22
+C1135,Boutique Diop,Boutique,Libreville,Gabon,2026-08-13
+C1136,Alimentation Kabila Express,Boutique,Libreville,Gabon,2022-09-29
+C1137,Hôtel Massamba,Hôtel-Restaurant,Brazzaville,Congo,2023-06-20
+C1138,Ets Agbodjan,Boutique,Libreville,Gabon,2025-05-31
+C1139,Boutique Okemba Frères,Boutique,Lomé,Togo,2024-04-28
+C1140,Alimentation Agbodjan & Fils,Boutique,Brazzaville,Congo,2024-12-24
+C1141,Comptoir Essono Plus,Grossiste,Dakar,Sénégal,2023-09-30
+C1142,Ets Sarr Frères,Boutique,Lomé,Togo,2023-09-03
+C1143,Supermarché Ndiaye Center,Supermarché,Kinshasa,RDC,2026-01-22
+C1144,Supérette Okemba Plus,Supermarché,Dakar,Sénégal,2025-09-14
+C1145,Hôtel Ilunga,Hôtel-Restaurant,Kinshasa,RDC,2023-04-24
+C1146,Maison Owono,Boutique,Dakar,Sénégal,2024-04-08
+C1147,Hôtel Kouassi Plus,Hôtel-Restaurant,Kinshasa,RDC,2022-11-02
+C1148,Dépôt Sow,Grossiste,Dakar,Sénégal,2022-09-27
+C1149,Restaurant Essono Express,Hôtel-Restaurant,Kinshasa,RDC,2024-10-03
+C1150,Comptoir Tshibanda Frères,Grossiste,Yaoundé,Cameroun,2026-07-20
+C1151,Ets Mbala Frères,Boutique,Yaoundé,Cameroun,2024-10-30
+C1152,Alimentation Ekotto Express,Boutique,Kinshasa,RDC,2023-06-06
+C1153,Boutique Moukagni Center,Boutique,Libreville,Gabon,2025-07-05
+C1154,Supérette Lawson & Fils,Supermarché,Kinshasa,RDC,2024-02-02
+C1155,Alimentation Ngoma Market,Boutique,Kinshasa,RDC,2026-08-03
+C1156,Ets Nguema,Boutique,Lomé,Togo,2023-04-17
+C1157,Comptoir Bongo Frères,Grossiste,Lomé,Togo,2025-08-04
+C1158,Ets Bongo Center,Boutique,Libreville,Gabon,2023-02-23
+C1159,Alimentation Sow Plus,Boutique,Dakar,Sénégal,2025-11-10
+C1160,Dépôt Ondo Plus,Grossiste,Libreville,Gabon,2024-11-17
+C1161,Maison Mabiala Plus,Boutique,Brazzaville,Congo,2026-08-14
+C1162,Supermarché Mbala Center,Non renseigné,Libreville,Gabon,2025-12-03
+C1163,Ets Kabila Center,Boutique,Dakar,Sénégal,2025-04-25
+C1164,Ets Kabila & Fils,Boutique,Kinshasa,RDC,2022-12-21
+C1165,Maison Sarr & Fils,Boutique,Dakar,Sénégal,2025-08-02
+C1166,Maison Kpodar Center,Boutique,Lomé,Togo,2023-03-05
+C1167,Comptoir Massamba Center,Grossiste,Yaoundé,Cameroun,2024-05-23
+C1168,Dépôt Fall Express,Grossiste,Yaoundé,Cameroun,2025-04-21
+C1169,Dépôt Ekotto & Fils,Grossiste,Brazzaville,Congo,2025-06-30
+C1170,Dépôt Bongo Frères,Grossiste,Kinshasa,RDC,2025-06-17
+C1171,Maison Atangana Center,Boutique,Libreville,Gabon,2026-02-01
+C1172,Supérette Agbodjan Center,Supermarché,Kinshasa,RDC,2024-07-19
+C1173,Alimentation Amedzro Frères,Boutique,Libreville,Gabon,2025-07-18
+C1174,Maison Ngoma,Boutique,Kinshasa,RDC,2023-11-22
+C1175,Supermarché Essono Center,Supermarché,Kinshasa,RDC,2023-02-22
+C1176,Boutique Sarr Market,Boutique,Kinshasa,RDC,2023-07-23
+C1177,Alimentation Mbala Frères,Boutique,Dakar,Sénégal,2025-05-27
+C1178,Boutique Amedzro Express,Boutique,Libreville,Gabon,2024-11-26
+C1179,Restaurant Mensah Express,Hôtel-Restaurant,Dakar,Sénégal,2025-09-09
+C1180,Supermarché Massamba Plus,Supermarché,Yaoundé,Cameroun,2024-02-28
+C1181,Ets Essono & Fils,Boutique,Yaoundé,Cameroun,2026-06-18
+C1182,Dépôt Mensah,Grossiste,Dakar,Sénégal,2024-08-21
+C1183,Alimentation Ayissi Center,Boutique,Kinshasa,RDC,2024-12-15
+C1184,Boutique Ngoma Plus,Boutique,Kinshasa,RDC,2024-12-20
+C1185,Dépôt Owono Express,Grossiste,Lomé,Togo,2022-10-26
+C1186,Supérette Mensah & Fils,Supermarché,Brazzaville,Congo,2024-06-10
+C1187,Maison Kabila & Fils,Boutique,Yaoundé,Cameroun,2026-06-19
+C1188,Supermarché Ngoma,Supermarché,Libreville,Gabon,2023-03-01
+C1189,Restaurant Ndiaye,Hôtel-Restaurant,Yaoundé,Cameroun,2023-09-17
+C1190,Ets Ndiaye Frères,Boutique,Libreville,Gabon,2025-08-10
+C1191,Ets Okemba Express,Boutique,Libreville,Gabon,2023-06-09
+C1192,Alimentation Mbala Plus,Boutique,Dakar,Sénégal,2023-01-21
+C1193,Groupe Atangana Express,Grossiste,Yaoundé,Cameroun,2023-03-12
+C1194,Supermarché Ba Center,Supermarché,Libreville,Gabon,2023-10-21
+C1195,Boutique Tshibanda Plus,Boutique,Brazzaville,Congo,2022-12-12
+C1196,Restaurant Agbodjan,Hôtel-Restaurant,Kinshasa,RDC,2024-03-31
+C1197,Supérette Fall,Supermarché,Dakar,Sénégal,2023-05-16
+C1198,Supérette Okemba Center,Supermarché,Libreville,Gabon,2024-02-18
+C1199,Alimentation Mutombo Market,Boutique,Kinshasa,RDC,2022-07-19
+C1200,Boutique Moukagni Frères,Boutique,Dakar,Sénégal,2022-08-27
+C1201,Ets Lawson Frères,Boutique,Dakar,Sénégal,2026-04-13
+C1202,Comptoir Lawson,Grossiste,Kinshasa,RDC,2022-08-13
+C1203,Restaurant Sarr Center,Hôtel-Restaurant,Kinshasa,RDC,2026-04-14
+C1204,Maison Kabila,Boutique,Libreville,Gabon,2023-09-26
+C1205,Ets Mensah Market,Boutique,Lomé,Togo,2023-06-17
+C1206,Boutique Ondo Center,Boutique,Brazzaville,Congo,2024-02-21
+C1207,Ets Kouassi Express,Boutique,Yaoundé,Cameroun,2024-12-22
+C1208,Hôtel Ondo,Hôtel-Restaurant,Kinshasa,RDC,2025-06-04
+C1209,Hôtel Mensah Frères,Hôtel-Restaurant,Brazzaville,Congo,2025-07-31
+C1210,Comptoir Ondo & Fils,Grossiste,Yaoundé,Cameroun,2023-03-10
+C1211,Dépôt Kabila,Grossiste,Dakar,Sénégal,2023-05-01
+C1212,Maison Fall,Boutique,Yaoundé,Cameroun,2026-02-26
+C1213,Boutique Bongo Plus,Boutique,Lomé,Togo,2025-09-02
+C1214,Maison Ba Frères,Boutique,Lomé,Togo,2024-04-02
+C1215,Supérette Sarr,Supermarché,Kinshasa,RDC,2025-11-15
+C1216,Maison Fall Center,Boutique,Kinshasa,RDC,2024-01-06
+C1217,Boutique Ekotto Center,Boutique,Yaoundé,Cameroun,2026-03-24
+C1218,Maison Moukagni & Fils,Non renseigné,Yaoundé,Cameroun,2023-04-11
+C1219,Ets Lawson & Fils,Boutique,Lomé,Togo,2023-11-26
+C1220,Boutique Okemba & Fils,Boutique,Libreville,Gabon,2023-05-20
+C1221,Ets Atangana Express,Boutique,Libreville,Gabon,2022-12-03
+C1222,Alimentation Nguema Express,Boutique,Libreville,Gabon,2024-10-24
+C1223,Boutique Ba,Boutique,Yaoundé,Cameroun,2023-09-26
+C1224,Alimentation Lawson,Boutique,Kinshasa,RDC,2026-02-03
+C1225,Comptoir Sarr,Grossiste,Yaoundé,Cameroun,2023-09-13
+C1226,Boutique Massamba,Boutique,Kinshasa,RDC,2022-12-11
+C1227,Maison Moukagni & Fils,Boutique,Lomé,Togo,2026-05-08
+C1228,Boutique Ngoma Frères,Boutique,Brazzaville,Congo,2024-02-16
+C1229,Boutique Sow Plus,Boutique,Libreville,Gabon,2024-08-06
+C1230,Maison Kouassi Express,Boutique,Yaoundé,Cameroun,2024-11-12
+C1231,Hôtel Fall,Hôtel-Restaurant,Yaoundé,Cameroun,2023-02-11
+C1232,Maison Agbodjan Frères,Boutique,Kinshasa,RDC,2025-08-14
+C1233,Boutique Owono,Boutique,Lomé,Togo,2024-12-05
+C1234,Dépôt Amedzro Market,Non renseigné,Lomé,Togo,2023-02-12
+C1235,Supérette Sarr Frères,Supermarché,Kinshasa,RDC,2023-06-05
+C1236,Supermarché Ondo,Supermarché,Dakar,Sénégal,2026-06-12
+C1237,Maison Moukagni & Fils,Boutique,Kinshasa,RDC,2022-10-10
+C1238,Restaurant Tshibanda Frères,Hôtel-Restaurant,Kinshasa,RDC,2023-04-19
+C1239,Alimentation Kabila,Boutique,Kinshasa,RDC,2026-01-13
+C1240,Hôtel Lawson Plus,Hôtel-Restaurant,Lomé,Togo,2023-05-16
+C1241,Boutique Ekotto Center,Boutique,Libreville,Gabon,2023-06-09
+C1242,Maison Essono Frères,Boutique,Brazzaville,Congo,2026-02-18
+C1243,Groupe Amedzro Market,Grossiste,Kinshasa,RDC,2024-09-16
+C1244,Supérette Atangana Express,Supermarché,Brazzaville,Congo,2023-11-13
+C1245,Restaurant Ekotto & Fils,Hôtel-Restaurant,Yaoundé,Cameroun,2023-04-16
+C1246,Alimentation Ondo Center,Boutique,Yaoundé,Cameroun,2024-10-23
+C1247,Ets Okemba Center,Boutique,Kinshasa,RDC,2024-02-24
+C1248,Hôtel Ayissi & Fils,Hôtel-Restaurant,Brazzaville,Congo,2024-08-02
+C1249,Supérette Diop & Fils,Supermarché,Dakar,Sénégal,2026-03-13
+C1250,Dépôt Agbodjan Plus,Grossiste,Kinshasa,RDC,2024-01-17
+C1251,Boutique Tshibanda Center,Boutique,Brazzaville,Congo,2025-03-20
+C1252,Boutique Ondo Plus,Boutique,Yaoundé,Cameroun,2025-08-31
+C1253,Maison Agbodjan & Fils,Boutique,Yaoundé,Cameroun,2024-02-14
+C1254,Maison Mbala Plus,Boutique,Kinshasa,RDC,2025-08-16
+C1255,Boutique Moukagni,Boutique,Brazzaville,Congo,2022-09-07
+C1256,Supermarché Atangana,Supermarché,Libreville,Gabon,2023-12-21
+C1257,Dépôt Massamba,Grossiste,Kinshasa,RDC,2022-12-22
+C1258,Ets Fall Plus,Non renseigné,Libreville,Gabon,2023-05-01
+C1259,Ets Lawson,Boutique,Brazzaville,Congo,2022-09-08
+C1260,Dépôt Agbodjan,Grossiste,Brazzaville,Congo,2026-06-16
+C1261,Maison Amedzro & Fils,Boutique,Dakar,Sénégal,2025-04-01
+C1262,Supérette Lawson & Fils,Supermarché,Kinshasa,RDC,2025-03-22
+C1263,Ets Tshibanda Express,Boutique,Lomé,Togo,2023-08-13
+C1264,Supermarché Bongo Express,Supermarché,Dakar,Sénégal,2025-11-05
+C1265,Alimentation Moukagni Express,Boutique,Libreville,Gabon,2026-06-22
+C1266,Maison Mensah Market,Boutique,Kinshasa,RDC,2026-06-22
+C1267,Restaurant Ondo,Hôtel-Restaurant,Kinshasa,RDC,2024-02-21
+C1268,Maison Ndiaye & Fils,Boutique,Dakar,Sénégal,2024-09-08
+C1269,Supérette Amedzro Market,Supermarché,Libreville,Gabon,2024-08-22
+C1270,Comptoir Fall & Fils,Grossiste,Brazzaville,Congo,2023-12-23
+C1271,Supermarché Owono Plus,Supermarché,Brazzaville,Congo,2024-12-08
+C1272,Supermarché Mensah Market,Supermarché,Libreville,Gabon,2024-09-03
+C1273,Supermarché Ondo Center,Supermarché,Kinshasa,RDC,2025-01-17
+C1274,Comptoir Massamba Market,Grossiste,Brazzaville,Congo,2023-06-03
+C1275,Supérette Ndiaye Frères,Supermarché,Kinshasa,RDC,2024-11-04
+C1276,Ets Moukagni,Boutique,Dakar,Sénégal,2024-03-05
+C1277,Groupe Fall Center,Grossiste,Kinshasa,RDC,2023-01-04
+C1278,Hôtel Kabila Plus,Hôtel-Restaurant,Libreville,Gabon,2026-07-29
+C1279,Maison Moukagni Plus,Boutique,Libreville,Gabon,2023-05-07
+C1280,Hôtel Mbala Plus,Hôtel-Restaurant,Lomé,Togo,2022-09-17
+C1281,Comptoir Mbala Center,Grossiste,Yaoundé,Cameroun,2024-07-13
+C1282,Alimentation Kabila,Boutique,Libreville,Gabon,2026-06-11
+C1283,Restaurant Ilunga & Fils,Hôtel-Restaurant,Yaoundé,Cameroun,2024-12-04
+C1284,Ets Ayissi & Fils,Boutique,Yaoundé,Cameroun,2025-04-01
+C1285,Supermarché Tshibanda Plus,Supermarché,Libreville,Gabon,2023-10-29
+C1286,Boutique Ilunga Frères,Boutique,Dakar,Sénégal,2023-07-13
+C1287,Alimentation Ondo,Boutique,Kinshasa,RDC,2024-06-23
+C1288,Alimentation Mensah Frères,Boutique,Dakar,Sénégal,2023-04-25
+C1289,Alimentation Agbodjan Market,Boutique,Kinshasa,RDC,2024-12-14
+C1290,Ets Mbala Plus,Boutique,Lomé,Togo,2024-06-08
+C1291,Supermarché Mabiala Frères,Supermarché,Lomé,Togo,2024-12-06
+C1292,Restaurant Nguema,Hôtel-Restaurant,Yaoundé,Cameroun,2024-11-06
+C1293,Boutique Ndiaye & Fils,Boutique,Libreville,Gabon,2025-03-18
+C1294,Ets Kpodar,Boutique,Yaoundé,Cameroun,2026-03-30
+C1295,Maison Kouassi,Boutique,Yaoundé,Cameroun,2023-10-31
+C1296,Boutique Tshibanda Express,Boutique,Libreville,Gabon,2023-12-27
+C1297,Supermarché Essono Market,Supermarché,Kinshasa,RDC,2025-04-05
+C1298,Ets Mabiala & Fils,Boutique,Yaoundé,Cameroun,2023-06-14
+C1299,Ets Moukagni & Fils,Boutique,Yaoundé,Cameroun,2022-11-16
+C1300,Comptoir Nguema Plus,Grossiste,Yaoundé,Cameroun,2025-12-11
+C1301,Ets Lawson Plus,Boutique,Dakar,Sénégal,2024-12-22
+C1302,Ets Kouassi Center,Boutique,Brazzaville,Congo,2025-06-18
+C1303,Supérette Sow & Fils,Supermarché,Dakar,Sénégal,2024-12-18
+C1304,Maison Kpodar & Fils,Boutique,Lomé,Togo,2023-11-17
+C1305,Hôtel Ilunga Plus,Hôtel-Restaurant,Yaoundé,Cameroun,2023-07-13
+C1306,Dépôt Fall,Grossiste,Libreville,Gabon,2026-08-02
+C1307,Supérette Sow,Supermarché,Libreville,Gabon,2022-09-27
+C1308,Boutique Owono Frères,Boutique,Dakar,Sénégal,2024-10-18
+C1309,Restaurant Okemba Plus,Hôtel-Restaurant,Kinshasa,RDC,2023-08-27
+C1310,Restaurant Bongo Plus,Hôtel-Restaurant,Dakar,Sénégal,2023-06-07
+C1311,Maison Moukagni Frères,Boutique,Yaoundé,Cameroun,2024-11-18
+C1312,Comptoir Kouassi Express,Grossiste,Brazzaville,Congo,2024-11-13
+C1313,Ets Ngoma Market,Boutique,Dakar,Sénégal,2026-03-12
+C1314,Maison Lawson,Boutique,Kinshasa,RDC,2024-01-15
+C1315,Supérette Diop Center,Supermarché,Brazzaville,Congo,2022-08-15
+C1316,Maison Ondo Plus,Boutique,Yaoundé,Cameroun,2025-05-10
+C1317,Ets Mbala Frères,Boutique,Lomé,Togo,2023-09-24
+C1318,Maison Owono Center,Boutique,Kinshasa,RDC,2024-12-30
+C1319,Alimentation Mbala Market,Boutique,Libreville,Gabon,2023-12-09
+C1320,Dépôt Moukagni,Grossiste,Lomé,Togo,2023-02-03
+C1321,Maison Lawson & Fils,Boutique,Kinshasa,RDC,2024-10-23
+C1322,Ets Massamba Plus,Boutique,Yaoundé,Cameroun,2026-04-25
+C1323,Comptoir Ekotto Plus,Grossiste,Kinshasa,RDC,2023-04-27
+C1324,Hôtel Tshibanda,Hôtel-Restaurant,Kinshasa,RDC,2026-01-31
+C1325,Ets Mabiala,Boutique,Kinshasa,RDC,2024-06-12
+C1326,Alimentation Mabiala Plus,Boutique,Brazzaville,Congo,2024-02-20
+C1327,Groupe Kouassi Frères,Grossiste,Yaoundé,Cameroun,2022-08-10
+C1328,Hôtel Massamba Plus,Hôtel-Restaurant,Libreville,Gabon,2024-03-24
+C1329,Alimentation Okemba Center,Boutique,Yaoundé,Cameroun,2022-10-24
+C1330,Supermarché Okemba Frères,Supermarché,Dakar,Sénégal,2024-04-23
+C1331,Alimentation Bongo Express,Boutique,Brazzaville,Congo,2025-10-25
+C1332,Hôtel Ilunga,Hôtel-Restaurant,Lomé,Togo,2024-06-13
+C1333,Boutique Kouassi Market,Boutique,Brazzaville,Congo,2024-06-08
+C1334,Maison Bongo Frères,Boutique,Kinshasa,RDC,2023-04-09
+C1335,Boutique Amedzro Plus,Boutique,Kinshasa,RDC,2023-01-11
+C1336,Supermarché Ekotto & Fils,Supermarché,Kinshasa,RDC,2024-10-17
+C1337,Maison Agbodjan Frères,Boutique,Yaoundé,Cameroun,2025-01-07
+C1338,Supermarché Tshibanda Express,Supermarché,Dakar,Sénégal,2022-10-11
+C1339,Boutique Kpodar,Boutique,Kinshasa,RDC,2022-07-21
+C1340,Ets Ilunga Plus,Boutique,Libreville,Gabon,2023-05-09
+C1341,Comptoir Ndiaye,Grossiste,Brazzaville,Congo,2023-11-07
+C1342,Restaurant Ayissi,Hôtel-Restaurant,Yaoundé,Cameroun,2023-11-30
+C1343,Maison Atangana Frères,Boutique,Kinshasa,RDC,2024-01-30
+C1344,Hôtel Diop,Hôtel-Restaurant,Kinshasa,RDC,2023-01-29
+C1345,Restaurant Amedzro & Fils,Hôtel-Restaurant,Dakar,Sénégal,2024-01-14
+C1346,Boutique Diop,Boutique,Yaoundé,Cameroun,2026-03-18
+C1347,Boutique Ayissi,Boutique,Yaoundé,Cameroun,2025-10-11
+C1348,Hôtel Atangana Market,Hôtel-Restaurant,Brazzaville,Congo,2022-10-09
+C1349,Supérette Mbala & Fils,Supermarché,Libreville,Gabon,2022-11-07
+C1350,Boutique Diop,Boutique,Libreville,Gabon,2023-08-15
+C1351,Alimentation Ilunga,Boutique,Kinshasa,RDC,2022-08-12
+C1352,Comptoir Kouassi,Grossiste,Kinshasa,RDC,2023-01-25
+C1353,Boutique Atangana Center,Boutique,Yaoundé,Cameroun,2023-10-13
+C1354,Ets Lawson & Fils,Non renseigné,Yaoundé,Cameroun,2026-04-14
+C1355,Supérette Mutombo Plus,Supermarché,Libreville,Gabon,2025-11-09
+C1356,Hôtel Lawson Center,Hôtel-Restaurant,Kinshasa,RDC,2024-07-19
+C1357,Hôtel Essono,Hôtel-Restaurant,Dakar,Sénégal,2024-05-26
+C1358,Ets Sarr Center,Boutique,Yaoundé,Cameroun,2024-12-19
+C1359,Alimentation Fall Frères,Boutique,Dakar,Sénégal,2024-12-22
+C1360,Maison Agbodjan Market,Boutique,Lomé,Togo,2022-11-28
+C1361,Maison Sow Center,Boutique,Kinshasa,RDC,2026-04-15
+C1362,Boutique Mutombo,Boutique,Brazzaville,Congo,2023-12-05
+C1363,Boutique Ondo Frères,Boutique,Lomé,Togo,2024-09-13
+C1364,Boutique Ayissi Frères,Boutique,Kinshasa,RDC,2025-07-19
+C1365,Alimentation Okemba,Boutique,Libreville,Gabon,2023-06-29
+C1366,Alimentation Lawson,Boutique,Dakar,Sénégal,2023-03-26
+C1367,Supermarché Ekotto Frères,Supermarché,Brazzaville,Congo,2023-08-14
+C1368,Boutique Ngoma Express,Boutique,Kinshasa,RDC,2023-07-23
+C1369,Hôtel Ondo Center,Hôtel-Restaurant,Yaoundé,Cameroun,2025-01-30
+C1370,Hôtel Kabila,Hôtel-Restaurant,Kinshasa,RDC,2025-11-08
+C1371,Maison Bongo & Fils,Boutique,Dakar,Sénégal,2023-10-27
+C1372,Supérette Kouassi Frères,Supermarché,Brazzaville,Congo,2023-10-04
+C1373,Supermarché Ndiaye Frères,Supermarché,Kinshasa,RDC,2023-12-25
+C1374,Ets Okemba Express,Boutique,Dakar,Sénégal,2023-06-04
+C1375,Supérette Mabiala & Fils,Supermarché,Yaoundé,Cameroun,2026-07-29
+C1376,Supérette Kabila & Fils,Supermarché,Lomé,Togo,2025-02-08
+C1377,Restaurant Atangana Frères,Hôtel-Restaurant,Kinshasa,RDC,2024-08-12
+C1378,Dépôt Amedzro Plus,Non renseigné,Dakar,Sénégal,2022-09-04
+C1379,Boutique Essono Market,Boutique,Dakar,Sénégal,2026-07-31
+C1380,Comptoir Sarr Plus,Grossiste,Brazzaville,Congo,2022-11-27
+C1381,Restaurant Essono & Fils,Hôtel-Restaurant,Kinshasa,RDC,2024-03-08
+C1382,Maison Agbodjan Center,Boutique,Kinshasa,RDC,2024-07-28
+C1383,Supermarché Essono Market,Supermarché,Libreville,Gabon,2024-12-12
+C1384,Maison Diop,Boutique,Dakar,Sénégal,2024-08-07
+C1385,Supérette Ondo Frères,Supermarché,Dakar,Sénégal,2022-10-24
+C1386,Maison Agbodjan Market,Boutique,Dakar,Sénégal,2025-05-17
+C1387,Hôtel Okemba Center,Hôtel-Restaurant,Lomé,Togo,2022-10-23
+C1388,Maison Okemba Express,Boutique,Yaoundé,Cameroun,2025-05-31
+C1389,Alimentation Nguema,Boutique,Brazzaville,Congo,2023-02-04
+C1390,Hôtel Owono Plus,Hôtel-Restaurant,Kinshasa,RDC,2023-10-06
+C1391,Maison Ayissi,Boutique,Yaoundé,Cameroun,2026-02-11
+C1392,Maison Kabila Market,Boutique,Yaoundé,Cameroun,2024-05-28
+C1393,Supérette Mbala & Fils,Supermarché,Kinshasa,RDC,2022-07-28
+C1394,Alimentation Kpodar Express,Boutique,Kinshasa,RDC,2025-07-29
+C1395,Maison Amedzro Center,Boutique,Kinshasa,RDC,2023-11-30
+C1396,Boutique Fall Market,Boutique,Yaoundé,Cameroun,2023-11-04
+C1397,Alimentation Massamba,Boutique,Yaoundé,Cameroun,2025-07-02
+C1398,Supérette Mabiala Center,Supermarché,Kinshasa,RDC,2023-01-10
+C1399,Maison Fall Plus,Boutique,Kinshasa,RDC,2024-09-05
+C1400,Dépôt Lawson Plus,Grossiste,Dakar,Sénégal,2024-11-06
+C1401,Alimentation Ekotto,Boutique,Kinshasa,RDC,2024-12-14
+C1402,Dépôt Tshibanda,Grossiste,Lomé,Togo,2024-10-29
+C1403,Restaurant Sow Express,Hôtel-Restaurant,Yaoundé,Cameroun,2025-04-18
+C1404,Alimentation Ayissi & Fils,Boutique,Dakar,Sénégal,2024-10-11
+C1405,Comptoir Atangana Market,Grossiste,Dakar,Sénégal,2024-01-09
+C1406,Ets Sarr Market,Boutique,Brazzaville,Congo,2024-12-25
+C1407,Maison Kouassi Plus,Boutique,Kinshasa,RDC,2026-06-10
+C1408,Boutique Bongo Plus,Boutique,Lomé,Togo,2026-02-23
+C1409,Ets Owono Frères,Boutique,Kinshasa,RDC,2025-09-25
+C1410,Hôtel Essono Express,Hôtel-Restaurant,Yaoundé,Cameroun,2022-08-24
+C1411,Maison Sarr & Fils,Boutique,Yaoundé,Cameroun,2023-06-20
+C1412,Maison Lawson Center,Boutique,Brazzaville,Congo,2025-09-27
+C1413,Restaurant Kouassi Express,Non renseigné,Kinshasa,RDC,2024-01-26
+C1414,Comptoir Kabila & Fils,Grossiste,Dakar,Sénégal,2024-12-09
+C1415,Supérette Ayissi,Supermarché,Kinshasa,RDC,2023-07-06
+C1416,Boutique Agbodjan Express,Boutique,Yaoundé,Cameroun,2023-07-05
+C1417,Maison Atangana Market,Boutique,Yaoundé,Cameroun,2023-10-16
+C1418,Comptoir Tshibanda Express,Grossiste,Dakar,Sénégal,2023-11-19
+C1419,Boutique Amedzro,Boutique,Kinshasa,RDC,2026-07-04
+C1420,Alimentation Nguema,Boutique,Kinshasa,RDC,2025-06-22
+C1421,Restaurant Sow Express,Hôtel-Restaurant,Kinshasa,RDC,2025-04-21
+C1422,Boutique Sow Market,Boutique,Kinshasa,RDC,2023-08-23
+C1423,Hôtel Mutombo Express,Hôtel-Restaurant,Yaoundé,Cameroun,2025-04-10
+C1424,Supermarché Mabiala Express,Supermarché,Kinshasa,RDC,2024-10-24
+C1425,Supermarché Atangana,Supermarché,Kinshasa,RDC,2023-02-23
+C1426,Hôtel Kabila Market,Hôtel-Restaurant,Yaoundé,Cameroun,2025-12-02
+C1427,Supérette Ayissi,Supermarché,Lomé,Togo,2023-03-27
+C1428,Restaurant Ngoma Express,Hôtel-Restaurant,Brazzaville,Congo,2026-08-22
+C1429,Alimentation Ayissi Express,Boutique,Libreville,Gabon,2024-06-25
+C1430,Boutique Atangana Express,Boutique,Kinshasa,RDC,2024-11-07
+C1431,Supermarché Fall,Supermarché,Yaoundé,Cameroun,2023-06-22
+C1432,Hôtel Ekotto,Hôtel-Restaurant,Yaoundé,Cameroun,2024-06-23
+C1433,Restaurant Okemba Center,Hôtel-Restaurant,Libreville,Gabon,2023-08-14
+C1434,Boutique Tshibanda Frères,Boutique,Lomé,Togo,2026-04-16
+C1435,Ets Ndiaye Center,Boutique,Brazzaville,Congo,2024-07-04
+C1436,Dépôt Kouassi Center,Grossiste,Yaoundé,Cameroun,2025-06-15
+C1437,Ets Ayissi Plus,Boutique,Yaoundé,Cameroun,2023-05-08
+C1438,Supérette Massamba Frères,Supermarché,Lomé,Togo,2024-12-16
+C1439,Alimentation Diop,Boutique,Brazzaville,Congo,2025-10-24
+C1440,Supermarché Essono Express,Supermarché,Brazzaville,Congo,2024-07-13
+C1441,Ets Kabila,Boutique,Yaoundé,Cameroun,2024-02-06
+C1442,Supermarché Kabila Market,Supermarché,Dakar,Sénégal,2024-11-23
+C1443,Ets Mensah Frères,Boutique,Lomé,Togo,2024-11-19
+C1444,Boutique Ilunga Center,Boutique,Brazzaville,Congo,2026-02-15
+C1445,Restaurant Massamba Frères,Hôtel-Restaurant,Dakar,Sénégal,2026-02-02
+C1446,Comptoir Atangana Frères,Grossiste,Yaoundé,Cameroun,2024-08-05
+C1447,Alimentation Fall Frères,Boutique,Yaoundé,Cameroun,2022-09-14
+C1448,Maison Ndiaye Plus,Boutique,Kinshasa,RDC,2025-04-17
+C1449,Boutique Okemba,Boutique,Dakar,Sénégal,2025-06-25
+C1450,Boutique Massamba,Boutique,Kinshasa,RDC,2024-01-15
+C1451,Alimentation Kabila Center,Boutique,Dakar,Sénégal,2026-01-08
+C1452,Supérette Ngoma Express,Supermarché,Libreville,Gabon,2025-03-30
+C1453,Hôtel Mensah & Fils,Hôtel-Restaurant,Kinshasa,RDC,2023-06-21
+C1454,Ets Massamba Plus,Boutique,Kinshasa,RDC,2024-07-29
+C1455,Ets Ngoma Center,Boutique,Libreville,Gabon,2023-04-24
+C1456,Dépôt Mensah Frères,Grossiste,Libreville,Gabon,2023-05-07
+C1457,Boutique Okemba Express,Boutique,Lomé,Togo,2026-06-11
+C1458,Maison Mabiala,Boutique,Brazzaville,Congo,2025-07-15
+C1459,Dépôt Ngoma Plus,Grossiste,Brazzaville,Congo,2026-07-02
+C1460,Boutique Kpodar Frères,Boutique,Yaoundé,Cameroun,2023-11-13
+C1461,Supermarché Mabiala,Supermarché,Libreville,Gabon,2023-12-20
+C1462,Ets Kouassi Plus,Boutique,Dakar,Sénégal,2022-11-08
+C1463,Maison Ekotto,Boutique,Brazzaville,Congo,2025-01-10
+C1464,Maison Ngoma Frères,Boutique,Libreville,Gabon,2026-01-25
+C1465,Maison Kouassi Frères,Boutique,Brazzaville,Congo,2024-01-29
+C1466,Maison Okemba & Fils,Boutique,Dakar,Sénégal,2025-05-08
+C1467,Comptoir Sarr,Grossiste,Brazzaville,Congo,2024-03-13
+C1468,Supérette Ilunga Plus,Supermarché,Kinshasa,RDC,2025-05-26
+C1469,Ets Ndiaye Center,Boutique,Kinshasa,RDC,2022-09-08
+C1470,Comptoir Bongo,Grossiste,Kinshasa,RDC,2024-10-11
+C1471,Restaurant Lawson,Hôtel-Restaurant,Yaoundé,Cameroun,2024-04-27
+C1472,Maison Ilunga Center,Boutique,Kinshasa,RDC,2024-02-23
+C1473,Supermarché Ekotto & Fils,Supermarché,Dakar,Sénégal,2025-07-24
+C1474,Restaurant Tshibanda Frères,Hôtel-Restaurant,Yaoundé,Cameroun,2025-06-22
+C1475,Groupe Atangana,Grossiste,Dakar,Sénégal,2024-02-16
+C1476,Maison Diop & Fils,Boutique,Libreville,Gabon,2023-03-11
+C1477,Groupe Okemba,Grossiste,Kinshasa,RDC,2023-06-08
+C1478,Dépôt Moukagni Plus,Grossiste,Brazzaville,Congo,2025-12-12
+C1479,Maison Sarr,Boutique,Dakar,Sénégal,2024-07-06
+C1480,Boutique Kpodar Center,Boutique,Lomé,Togo,2024-09-10
+C1481,Hôtel Nguema Plus,Hôtel-Restaurant,Kinshasa,RDC,2023-04-15
+C1482,Boutique Tshibanda Market,Boutique,Libreville,Gabon,2024-09-16
+C1483,Ets Okemba Express,Boutique,Dakar,Sénégal,2023-07-07
+C1484,Ets Sarr,Boutique,Kinshasa,RDC,2022-09-18
+C1485,Hôtel Mutombo Market,Hôtel-Restaurant,Libreville,Gabon,2025-02-28
+C1486,Maison Ekotto & Fils,Boutique,Libreville,Gabon,2024-02-28
+C1487,Comptoir Ndiaye Express,Grossiste,Kinshasa,RDC,2024-11-01
+C1488,Maison Agbodjan,Boutique,Dakar,Sénégal,2024-03-19
+C1489,Ets Lawson,Boutique,Dakar,Sénégal,2023-07-29
+C1490,Hôtel Ondo Market,Hôtel-Restaurant,Yaoundé,Cameroun,2024-08-25
+C1491,Maison Essono & Fils,Boutique,Libreville,Gabon,2022-10-24
+C1492,Ets Ndiaye Plus,Boutique,Libreville,Gabon,2023-03-25
+C1493,Alimentation Ndiaye Frères,Boutique,Dakar,Sénégal,2025-04-17
+C1494,Maison Kouassi Plus,Boutique,Kinshasa,RDC,2026-06-30
+C1495,Groupe Ilunga,Grossiste,Yaoundé,Cameroun,2023-08-16
+C1496,Boutique Lawson Express,Boutique,Libreville,Gabon,2024-04-24
+C1497,Ets Agbodjan & Fils,Boutique,Kinshasa,RDC,2023-10-30
+C1498,Alimentation Kabila Frères,Boutique,Lomé,Togo,2022-12-09
+C1499,Hôtel Kouassi Plus,Non renseigné,Yaoundé,Cameroun,2024-05-09
+C1500,Maison Mensah Plus,Boutique,Kinshasa,RDC,2024-07-03
+C1501,Alimentation Atangana Plus,Boutique,Dakar,Sénégal,2024-04-26
+C1502,Maison Ngoma,Boutique,Dakar,Sénégal,2022-08-31
+C1503,Boutique Kabila Frères,Boutique,Yaoundé,Cameroun,2024-01-23
+C1504,Boutique Atangana Plus,Boutique,Dakar,Sénégal,2025-02-04
+C1505,Dépôt Mensah Center,Grossiste,Kinshasa,RDC,2023-04-27
+C1506,Supermarché Ekotto Market,Supermarché,Libreville,Gabon,2022-11-29
+C1507,Ets Moukagni Express,Boutique,Dakar,Sénégal,2022-08-10
+C1508,Hôtel Mensah,Hôtel-Restaurant,Yaoundé,Cameroun,2023-06-23
+C1509,Boutique Kpodar Plus,Boutique,Kinshasa,RDC,2024-06-11
+C1510,Dépôt Ilunga Center,Grossiste,Dakar,Sénégal,2025-06-02
+C1511,Supermarché Massamba,Supermarché,Libreville,Gabon,2025-11-19
+C1512,Supermarché Ilunga Market,Supermarché,Lomé,Togo,2025-12-16
+C1513,Boutique Fall,Boutique,Libreville,Gabon,2023-06-25
+C1514,Ets Ilunga & Fils,Boutique,Dakar,Sénégal,2023-06-12
+C1515,Maison Atangana Plus,Boutique,Lomé,Togo,2023-05-19
+C1516,Restaurant Atangana Market,Hôtel-Restaurant,Yaoundé,Cameroun,2026-04-05
+C1517,Ets Amedzro Frères,Boutique,Lomé,Togo,2026-02-25
+C1518,Ets Sarr & Fils,Boutique,Yaoundé,Cameroun,2025-05-30
+C1519,Boutique Lawson Center,Boutique,Libreville,Gabon,2026-07-10
+C1520,Hôtel Agbodjan Express,Hôtel-Restaurant,Dakar,Sénégal,2024-08-16
+C1521,Alimentation Kpodar Center,Boutique,Libreville,Gabon,2026-01-24
+C1522,Hôtel Amedzro & Fils,Hôtel-Restaurant,Brazzaville,Congo,2026-04-04
+C1523,Supérette Owono Center,Supermarché,Dakar,Sénégal,2022-11-29
+C1524,Alimentation Ndiaye Center,Boutique,Yaoundé,Cameroun,2024-06-30
+C1525,Supérette Agbodjan,Supermarché,Brazzaville,Congo,2023-09-12
+C1526,Supermarché Kouassi & Fils,Supermarché,Kinshasa,RDC,2025-08-23
+C1527,Dépôt Ndiaye Express,Grossiste,Kinshasa,RDC,2023-06-01
+C1528,Supérette Nguema,Supermarché,Yaoundé,Cameroun,2024-07-29
+C1529,Maison Moukagni Center,Boutique,Brazzaville,Congo,2024-05-17
+C1530,Boutique Ba,Boutique,Lomé,Togo,2024-07-08
+C1531,Alimentation Tshibanda Frères,Boutique,Yaoundé,Cameroun,2023-07-25
+C1532,Ets Ndiaye & Fils,Boutique,Dakar,Sénégal,2024-06-02
+C1533,Maison Ayissi Express,Boutique,Lomé,Togo,2024-05-21
+C1534,Ets Atangana & Fils,Boutique,Yaoundé,Cameroun,2024-03-26
+C1535,Ets Mbala & Fils,Boutique,Brazzaville,Congo,2024-03-27
+C1536,Ets Mabiala,Boutique,Yaoundé,Cameroun,2024-03-03
+C1537,Hôtel Owono Center,Hôtel-Restaurant,Lomé,Togo,2025-09-26
+C1538,Alimentation Ba Express,Boutique,Lomé,Togo,2024-02-21
+C1539,Alimentation Ba,Boutique,Brazzaville,Congo,2023-02-18
+C1540,Hôtel Kpodar Center,Hôtel-Restaurant,Kinshasa,RDC,2024-10-14
+C1541,Maison Mutombo Market,Boutique,Libreville,Gabon,2025-02-06
+C1542,Supérette Amedzro Frères,Supermarché,Dakar,Sénégal,2024-05-09
+C1543,Boutique Mutombo Frères,Boutique,Kinshasa,RDC,2023-01-28
+C1544,Maison Ba Market,Boutique,Dakar,Sénégal,2023-08-13
+C1545,Comptoir Diop Center,Grossiste,Libreville,Gabon,2024-08-23
+C1546,Hôtel Massamba,Hôtel-Restaurant,Kinshasa,RDC,2024-09-24
+C1547,Boutique Sarr Market,Boutique,Kinshasa,RDC,2024-10-05
+C1548,Supermarché Ndiaye Express,Supermarché,Dakar,Sénégal,2023-08-02
+C1549,Alimentation Ayissi Plus,Boutique,Kinshasa,RDC,2024-07-11
+C1550,Supérette Kabila,Supermarché,Dakar,Sénégal,2023-06-01
+C1551,Hôtel Lawson & Fils,Hôtel-Restaurant,Dakar,Sénégal,2025-02-09
+C1552,Supermarché Ayissi Frères,Supermarché,Lomé,Togo,2026-02-26
+C1553,Supermarché Kpodar Center,Supermarché,Dakar,Sénégal,2024-09-07
+C1554,Ets Ekotto Plus,Boutique,Kinshasa,RDC,2025-11-01
+C1555,Hôtel Tshibanda Frères,Hôtel-Restaurant,Kinshasa,RDC,2026-02-21
+C1556,Supérette Diop Plus,Supermarché,Kinshasa,RDC,2023-08-20
+C1557,Maison Nguema & Fils,Boutique,Brazzaville,Congo,2024-08-03
+C1558,Supermarché Diop & Fils,Supermarché,Libreville,Gabon,2023-03-28
+C1559,Boutique Mbala Market,Boutique,Dakar,Sénégal,2024-11-15
+C1560,Groupe Kpodar,Grossiste,Yaoundé,Cameroun,2023-05-14
+C1561,Maison Ba Frères,Boutique,Dakar,Sénégal,2024-04-28
+C1562,Maison Sow Plus,Boutique,Kinshasa,RDC,2022-08-26
+C1563,Supérette Owono Express,Supermarché,Kinshasa,RDC,2026-07-04
+C1564,Boutique Sarr Market,Boutique,Kinshasa,RDC,2024-01-21
+C1565,Comptoir Mabiala Center,Grossiste,Dakar,Sénégal,2026-06-14
+C1566,Alimentation Massamba Plus,Boutique,Dakar,Sénégal,2023-08-09
+C1567,Restaurant Massamba Market,Hôtel-Restaurant,Kinshasa,RDC,2024-11-27
+C1568,Boutique Ekotto Center,Boutique,Dakar,Sénégal,2024-11-17
+C1569,Boutique Ayissi Plus,Boutique,Brazzaville,Congo,2024-09-13
+C1570,Boutique Ba Express,Non renseigné,Brazzaville,Congo,2023-11-29
+C1571,Supermarché Mensah,Supermarché,Brazzaville,Congo,2026-04-15
+C1572,Ets Kabila,Boutique,Brazzaville,Congo,2025-10-23
+C1573,Hôtel Ondo Plus,Hôtel-Restaurant,Dakar,Sénégal,2025-05-04
+C1574,Ets Okemba Center,Boutique,Kinshasa,RDC,2023-07-02
+C1575,Boutique Owono Express,Boutique,Dakar,Sénégal,2025-06-03
+C1576,Boutique Mabiala Frères,Boutique,Yaoundé,Cameroun,2023-07-11
+C1577,Supermarché Ilunga Center,Supermarché,Dakar,Sénégal,2026-03-03
+C1578,Alimentation Nguema Express,Boutique,Brazzaville,Congo,2023-08-22
+C1579,Alimentation Ayissi Frères,Boutique,Brazzaville,Congo,2025-08-29
+C1580,Supérette Mabiala,Supermarché,Brazzaville,Congo,2024-02-24
+C1581,Restaurant Tshibanda Center,Hôtel-Restaurant,Brazzaville,Congo,2023-12-12
+C1582,Maison Tshibanda Frères,Boutique,Libreville,Gabon,2024-10-25
+C1583,Maison Sow & Fils,Boutique,Libreville,Gabon,2026-01-15
+C1584,Boutique Ba Frères,Boutique,Yaoundé,Cameroun,2022-07-23
+C1585,Dépôt Owono & Fils,Grossiste,Kinshasa,RDC,2026-06-11
+C1586,Maison Ngoma Center,Boutique,Yaoundé,Cameroun,2023-05-05
+C1587,Ets Mbala,Boutique,Kinshasa,RDC,2022-09-02
+C1588,Ets Ndiaye,Boutique,Lomé,Togo,2024-09-17
+C1589,Alimentation Mutombo Express,Boutique,Kinshasa,RDC,2025-02-26
+C1590,Hôtel Mbala,Hôtel-Restaurant,Libreville,Gabon,2024-06-13
+C1591,Supermarché Mabiala Center,Supermarché,Kinshasa,RDC,2023-05-22
+C1592,Comptoir Mbala,Grossiste,Dakar,Sénégal,2022-12-05
+C1593,Maison Kabila Express,Boutique,Kinshasa,RDC,2022-12-05
+C1594,Groupe Kpodar & Fils,Grossiste,Kinshasa,RDC,2024-08-06
+C1595,Ets Nguema Market,Boutique,Kinshasa,RDC,2024-10-29
+C1596,Alimentation Kouassi & Fils,Boutique,Yaoundé,Cameroun,2023-12-02
+C1597,Boutique Ayissi Center,Boutique,Yaoundé,Cameroun,2024-04-24
+C1598,Boutique Ekotto,Boutique,Kinshasa,RDC,2024-12-04
+C1599,Maison Mutombo,Boutique,Kinshasa,RDC,2024-11-02
+C1600,Boutique Mensah Market,Boutique,Yaoundé,Cameroun,2022-11-14
+C1601,Boutique Agbodjan Frères,Boutique,Kinshasa,RDC,2024-03-26
+C1602,Maison Massamba & Fils,Boutique,Libreville,Gabon,2023-11-30
+C1603,Restaurant Ilunga Market,Hôtel-Restaurant,Yaoundé,Cameroun,2025-11-15
+C1604,Restaurant Kabila Center,Hôtel-Restaurant,Libreville,Gabon,2023-11-20
+C1605,Boutique Kouassi,Boutique,Brazzaville,Congo,2026-01-21
+C1606,Maison Ayissi Frères,Boutique,Brazzaville,Congo,2024-03-05
+C1607,Maison Kouassi Market,Boutique,Yaoundé,Cameroun,2023-01-22
+C1608,Groupe Fall Plus,Grossiste,Brazzaville,Congo,2026-04-30
+C1609,Ets Owono Plus,Boutique,Dakar,Sénégal,2023-11-23
+C1610,Restaurant Moukagni Frères,Hôtel-Restaurant,Lomé,Togo,2025-05-14
+C1611,Ets Owono Center,Boutique,Lomé,Togo,2023-08-13
+C1612,Alimentation Okemba & Fils,Boutique,Lomé,Togo,2024-03-27
+C1613,Alimentation Sarr,Boutique,Libreville,Gabon,2025-11-27
+C1614,Ets Diop Express,Boutique,Yaoundé,Cameroun,2026-03-14
+C1615,Ets Tshibanda Plus,Boutique,Dakar,Sénégal,2023-03-24
+C1616,Alimentation Massamba Plus,Boutique,Yaoundé,Cameroun,2022-07-23
+C1617,Restaurant Ondo Frères,Hôtel-Restaurant,Brazzaville,Congo,2026-04-30
+C1618,Supérette Bongo Frères,Supermarché,Brazzaville,Congo,2023-12-10
+C1619,Supermarché Ndiaye Market,Supermarché,Libreville,Gabon,2022-07-28
+C1620,Boutique Mbala & Fils,Boutique,Brazzaville,Congo,2023-12-05
+C1621,Restaurant Mutombo Plus,Hôtel-Restaurant,Kinshasa,RDC,2024-01-08
+C1622,Ets Mensah Express,Boutique,Dakar,Sénégal,2026-08-23
+C1623,Supérette Amedzro Market,Supermarché,Brazzaville,Congo,2022-12-29
+C1624,Maison Amedzro & Fils,Boutique,Brazzaville,Congo,2024-12-11
+C1625,Alimentation Mensah Center,Boutique,Brazzaville,Congo,2026-05-17
+C1626,Supermarché Okemba Plus,Supermarché,Kinshasa,RDC,2024-08-02
+C1627,Ets Ilunga Market,Boutique,Yaoundé,Cameroun,2025-05-04
+C1628,Maison Ngoma Express,Boutique,Dakar,Sénégal,2026-07-24
+C1629,Supermarché Diop Express,Supermarché,Dakar,Sénégal,2024-03-21
+C1630,Hôtel Kabila,Non renseigné,Dakar,Sénégal,2023-04-24
+C1631,Dépôt Ndiaye & Fils,Grossiste,Kinshasa,RDC,2024-03-21
+C1632,Boutique Okemba Frères,Boutique,Yaoundé,Cameroun,2024-12-23
+C1633,Alimentation Mutombo Plus,Boutique,Dakar,Sénégal,2025-05-06
+C1634,Ets Agbodjan & Fils,Boutique,Dakar,Sénégal,2022-11-08
+C1635,Alimentation Kouassi Center,Boutique,Yaoundé,Cameroun,2026-02-28
+C1636,Boutique Agbodjan Frères,Boutique,Brazzaville,Congo,2026-07-03
+C1637,Alimentation Kpodar Plus,Boutique,Lomé,Togo,2024-05-28
+C1638,Boutique Ayissi Frères,Boutique,Brazzaville,Congo,2022-07-20
+C1639,Supermarché Tshibanda Center,Supermarché,Lomé,Togo,2024-03-04
+C1640,Alimentation Mensah Plus,Boutique,Kinshasa,RDC,2023-12-16
+C1641,Boutique Bongo & Fils,Boutique,Lomé,Togo,2026-08-23
+C1642,Alimentation Atangana & Fils,Boutique,Kinshasa,RDC,2025-06-11
+C1643,Maison Ayissi Express,Boutique,Brazzaville,Congo,2023-11-03
+C1644,Hôtel Agbodjan Express,Hôtel-Restaurant,Yaoundé,Cameroun,2026-03-12
+C1645,Boutique Ndiaye & Fils,Boutique,Libreville,Gabon,2023-06-22
+C1646,Alimentation Nguema Plus,Boutique,Yaoundé,Cameroun,2023-06-20
+C1647,Alimentation Mbala Center,Boutique,Yaoundé,Cameroun,2023-02-24
+C1648,Alimentation Ba,Boutique,Dakar,Sénégal,2024-06-09
+C1649,Ets Mabiala Market,Boutique,Yaoundé,Cameroun,2023-09-16
+C1650,Ets Mabiala Center,Boutique,Libreville,Gabon,2025-01-17
+C1651,Alimentation Essono Express,Boutique,Lomé,Togo,2025-09-14
+C1652,Maison Sow Center,Boutique,Brazzaville,Congo,2024-10-04
+C1653,Ets Kabila Frères,Boutique,Libreville,Gabon,2024-04-02
+C1654,Boutique Moukagni,Boutique,Dakar,Sénégal,2024-06-06
+C1655,Maison Owono Center,Boutique,Kinshasa,RDC,2022-11-13
+C1656,Boutique Moukagni,Boutique,Dakar,Sénégal,2023-03-02
+C1657,Groupe Diop & Fils,Grossiste,Kinshasa,RDC,2024-11-01
+C1658,Groupe Mensah Frères,Grossiste,Yaoundé,Cameroun,2026-06-02
+C1659,Hôtel Mensah Market,Hôtel-Restaurant,Kinshasa,RDC,2025-11-20
+C1660,Dépôt Kouassi Express,Grossiste,Lomé,Togo,2026-06-08
+C1661,Hôtel Okemba Market,Hôtel-Restaurant,Libreville,Gabon,2023-03-20
+C1662,Supérette Mensah & Fils,Supermarché,Kinshasa,RDC,2024-07-28
+C1663,Alimentation Tshibanda,Boutique,Libreville,Gabon,2025-12-01
+C1664,Supérette Ba Center,Supermarché,Kinshasa,RDC,2023-08-25
+C1665,Boutique Bongo Express,Boutique,Lomé,Togo,2026-07-23
+C1666,Ets Mbala Frères,Boutique,Yaoundé,Cameroun,2024-06-07
+C1667,Alimentation Ba & Fils,Boutique,Dakar,Sénégal,2022-10-20
+C1668,Alimentation Nguema Market,Boutique,Libreville,Gabon,2024-06-19
+C1669,Maison Agbodjan Express,Boutique,Kinshasa,RDC,2022-12-28
+C1670,Alimentation Fall Frères,Boutique,Dakar,Sénégal,2022-10-14
+C1671,Supérette Amedzro,Supermarché,Kinshasa,RDC,2025-11-27
+C1672,Ets Tshibanda Center,Boutique,Kinshasa,RDC,2023-07-18
+C1673,Maison Ondo Center,Boutique,Brazzaville,Congo,2022-12-03
+C1674,Boutique Massamba Plus,Boutique,Lomé,Togo,2025-12-03
+C1675,Maison Ilunga Frères,Boutique,Brazzaville,Congo,2024-03-09
+C1676,Restaurant Okemba Center,Hôtel-Restaurant,Dakar,Sénégal,2024-04-03
+C1677,Alimentation Ba Express,Boutique,Dakar,Sénégal,2025-04-13
+C1678,Comptoir Tshibanda Market,Grossiste,Brazzaville,Congo,2022-11-12
+C1679,Boutique Okemba Express,Boutique,Libreville,Gabon,2024-01-16
+C1680,Supermarché Kpodar Express,Supermarché,Brazzaville,Congo,2023-04-20
+C1681,Boutique Ba Center,Boutique,Dakar,Sénégal,2022-07-19
+C1682,Boutique Ondo,Boutique,Brazzaville,Congo,2025-07-24
+C1683,Ets Mbala & Fils,Boutique,Yaoundé,Cameroun,2025-06-10
+C1684,Maison Mbala Express,Boutique,Yaoundé,Cameroun,2025-12-19
+C1685,Supérette Kpodar Frères,Supermarché,Kinshasa,RDC,2023-04-27
+C1686,Boutique Lawson Express,Boutique,Yaoundé,Cameroun,2023-06-09
+C1687,Boutique Ba Plus,Boutique,Brazzaville,Congo,2024-07-23
+C1688,Maison Ekotto & Fils,Boutique,Kinshasa,RDC,2023-02-18
+C1689,Maison Kpodar & Fils,Boutique,Yaoundé,Cameroun,2023-09-16
+C1690,Hôtel Moukagni Plus,Hôtel-Restaurant,Brazzaville,Congo,2023-05-28
+C1691,Supermarché Ilunga Plus,Supermarché,Kinshasa,RDC,2023-03-01
+C1692,Restaurant Agbodjan Plus,Hôtel-Restaurant,Brazzaville,Congo,2025-04-16
+C1693,Groupe Amedzro Express,Grossiste,Yaoundé,Cameroun,2026-05-03
+C1694,Comptoir Sow Frères,Grossiste,Kinshasa,RDC,2026-04-20
+C1695,Alimentation Ekotto Center,Boutique,Yaoundé,Cameroun,2023-01-20
+C1696,Supérette Essono Center,Supermarché,Lomé,Togo,2025-02-12
+C1697,Boutique Ekotto Center,Boutique,Lomé,Togo,2024-01-13
+C1698,Hôtel Kpodar & Fils,Hôtel-Restaurant,Yaoundé,Cameroun,2024-08-06
+C1699,Dépôt Ngoma,Grossiste,Kinshasa,RDC,2022-12-20
+C1700,Supermarché Mutombo Center,Supermarché,Lomé,Togo,2023-04-12
+C1701,Supérette Ondo Express,Supermarché,Yaoundé,Cameroun,2023-05-26
+C1702,Supérette Lawson Frères,Supermarché,Kinshasa,RDC,2024-04-01
+C1703,Alimentation Amedzro Express,Boutique,Libreville,Gabon,2025-05-04
+C1704,Groupe Ondo Frères,Grossiste,Kinshasa,RDC,2022-10-24
+C1705,Alimentation Owono Plus,Boutique,Kinshasa,RDC,2023-01-21
+C1706,Supermarché Mensah Market,Supermarché,Yaoundé,Cameroun,2023-11-25
+C1707,Alimentation Agbodjan Frères,Boutique,Kinshasa,RDC,2023-01-06
+C1708,Alimentation Ondo Center,Boutique,Dakar,Sénégal,2024-07-23
+C1709,Alimentation Essono Express,Boutique,Libreville,Gabon,2024-11-28
+C1710,Ets Amedzro Plus,Boutique,Dakar,Sénégal,2025-01-13
+C1711,Comptoir Ndiaye Plus,Grossiste,Dakar,Sénégal,2023-09-08
+C1712,Boutique Massamba Market,Boutique,Kinshasa,RDC,2022-11-18
+C1713,Ets Owono,Boutique,Kinshasa,RDC,2023-05-26
+C1714,Groupe Ba,Grossiste,Dakar,Sénégal,2026-06-26
+C1715,Maison Kouassi,Boutique,Yaoundé,Cameroun,2025-02-10
+C1716,Comptoir Mensah Market,Grossiste,Dakar,Sénégal,2025-03-19
+C1717,Restaurant Ilunga Market,Hôtel-Restaurant,Dakar,Sénégal,2026-04-01
+C1718,Maison Kouassi,Boutique,Kinshasa,RDC,2023-10-12
+C1719,Boutique Mbala Frères,Boutique,Dakar,Sénégal,2024-03-18
+C1720,Ets Tshibanda,Boutique,Libreville,Gabon,2023-10-24
+C1721,Alimentation Essono & Fils,Boutique,Dakar,Sénégal,2026-06-18
+C1722,Ets Fall Center,Boutique,Libreville,Gabon,2026-06-19
+C1723,Alimentation Amedzro & Fils,Boutique,Brazzaville,Congo,2023-12-26
+C1724,Boutique Mutombo Express,Boutique,Brazzaville,Congo,2023-10-19
+C1725,Maison Mabiala,Boutique,Dakar,Sénégal,2023-01-31
+C1726,Boutique Kabila Frères,Boutique,Brazzaville,Congo,2023-08-26
+C1727,Boutique Lawson,Boutique,Kinshasa,RDC,2023-08-20
+C1728,Boutique Bongo Plus,Boutique,Yaoundé,Cameroun,2024-01-02
+C1729,Dépôt Mabiala Center,Grossiste,Kinshasa,RDC,2023-10-06
+C1730,Supérette Agbodjan Express,Supermarché,Lomé,Togo,2025-07-18
+C1731,Supermarché Lawson Center,Supermarché,Kinshasa,RDC,2022-10-04
+C1732,Alimentation Lawson Market,Boutique,Lomé,Togo,2024-10-30
+C1733,Restaurant Kabila Express,Hôtel-Restaurant,Lomé,Togo,2024-10-30
+C1734,Ets Nguema Center,Boutique,Dakar,Sénégal,2025-08-28
+C1735,Boutique Ilunga,Boutique,Kinshasa,RDC,2022-07-22
+C1736,Ets Fall,Boutique,Brazzaville,Congo,2023-10-25
+C1737,Restaurant Bongo Market,Hôtel-Restaurant,Libreville,Gabon,2024-06-04
+C1738,Ets Sow & Fils,Boutique,Kinshasa,RDC,2023-02-27
+C1739,Groupe Owono & Fils,Grossiste,Lomé,Togo,2026-02-26
+C1740,Supérette Ekotto Market,Supermarché,Lomé,Togo,2022-09-05
+C1741,Maison Mutombo Center,Boutique,Kinshasa,RDC,2025-02-12
+C1742,Alimentation Kpodar,Boutique,Yaoundé,Cameroun,2023-06-14
+C1743,Comptoir Sow Plus,Grossiste,Kinshasa,RDC,2026-06-01
+C1744,Boutique Ondo Center,Boutique,Kinshasa,RDC,2025-08-13
+C1745,Supermarché Ayissi Center,Supermarché,Libreville,Gabon,2025-03-31
+C1746,Supermarché Bongo & Fils,Supermarché,Kinshasa,RDC,2022-09-25
+C1747,Maison Ndiaye Center,Boutique,Dakar,Sénégal,2023-08-08
+C1748,Maison Kabila Market,Boutique,Brazzaville,Congo,2024-10-30
+C1749,Maison Atangana Center,Boutique,Libreville,Gabon,2024-06-20
+C1750,Maison Agbodjan Market,Boutique,Kinshasa,RDC,2024-10-18
+C1751,Dépôt Mutombo Market,Grossiste,Kinshasa,RDC,2026-04-18
+C1752,Hôtel Agbodjan Center,Hôtel-Restaurant,Yaoundé,Cameroun,2026-04-23
+C1753,Maison Tshibanda Express,Boutique,Kinshasa,RDC,2024-12-27
+C1754,Supérette Fall & Fils,Supermarché,Brazzaville,Congo,2024-12-16
+C1755,Groupe Ekotto Plus,Grossiste,Kinshasa,RDC,2024-05-22
+C1756,Maison Ba,Boutique,Yaoundé,Cameroun,2024-09-19
+C1757,Groupe Atangana Market,Grossiste,Kinshasa,RDC,2022-09-30
+C1758,Alimentation Ekotto Market,Boutique,Dakar,Sénégal,2023-01-31
+C1759,Ets Agbodjan,Boutique,Brazzaville,Congo,2025-07-21
+C1760,Dépôt Owono Market,Grossiste,Kinshasa,RDC,2026-02-06
+C1761,Alimentation Sarr Express,Boutique,Kinshasa,RDC,2024-12-24
+C1762,Maison Moukagni,Boutique,Dakar,Sénégal,2022-09-09
+C1763,Supérette Ayissi,Supermarché,Yaoundé,Cameroun,2023-12-13
+C1764,Boutique Fall,Boutique,Kinshasa,RDC,2024-08-02
+C1765,Restaurant Ba & Fils,Hôtel-Restaurant,Dakar,Sénégal,2024-08-03
+C1766,Supermarché Kouassi Market,Supermarché,Lomé,Togo,2023-03-22
+C1767,Alimentation Ndiaye Market,Boutique,Dakar,Sénégal,2026-06-21
+C1768,Maison Lawson Frères,Boutique,Yaoundé,Cameroun,2024-06-15
+C1769,Dépôt Diop Plus,Grossiste,Dakar,Sénégal,2022-12-13
+C1770,Boutique Ayissi & Fils,Boutique,Dakar,Sénégal,2023-05-26
+C1771,Ets Fall,Boutique,Kinshasa,RDC,2024-04-01
+C1772,Hôtel Mabiala,Hôtel-Restaurant,Yaoundé,Cameroun,2022-07-27
+C1773,Groupe Massamba Center,Grossiste,Brazzaville,Congo,2022-09-16
+C1774,Maison Ekotto Plus,Boutique,Yaoundé,Cameroun,2025-04-22
+C1775,Dépôt Ba,Grossiste,Kinshasa,RDC,2023-10-10
+C1776,Alimentation Kouassi Frères,Boutique,Kinshasa,RDC,2023-01-29
+C1777,Dépôt Mbala Center,Grossiste,Brazzaville,Congo,2024-09-01
+C1778,Restaurant Diop Market,Hôtel-Restaurant,Yaoundé,Cameroun,2023-12-03
+C1779,Maison Massamba,Boutique,Kinshasa,RDC,2024-12-12
+C1780,Hôtel Kpodar Center,Hôtel-Restaurant,Dakar,Sénégal,2025-05-26
+C1781,Alimentation Sow,Boutique,Yaoundé,Cameroun,2024-10-24
+C1782,Boutique Diop & Fils,Boutique,Dakar,Sénégal,2022-12-27
+C1783,Boutique Mbala,Boutique,Yaoundé,Cameroun,2023-11-13
+C1784,Dépôt Moukagni Plus,Grossiste,Libreville,Gabon,2024-01-11
+C1785,Maison Ondo Frères,Boutique,Kinshasa,RDC,2023-03-10
+C1786,Alimentation Massamba,Boutique,Dakar,Sénégal,2023-12-28
+C1787,Restaurant Ndiaye Center,Hôtel-Restaurant,Yaoundé,Cameroun,2024-10-28
+C1788,Ets Kabila,Boutique,Yaoundé,Cameroun,2026-07-08
+C1789,Maison Nguema Center,Boutique,Kinshasa,RDC,2025-11-06
+C1790,Restaurant Massamba Express,Hôtel-Restaurant,Yaoundé,Cameroun,2022-12-25
+C1791,Supérette Okemba Plus,Supermarché,Kinshasa,RDC,2024-06-02
+C1792,Ets Ba Plus,Boutique,Lomé,Togo,2023-09-06
+C1793,Supérette Mensah,Supermarché,Yaoundé,Cameroun,2025-07-20
+C1794,Maison Ngoma,Boutique,Dakar,Sénégal,2024-06-27
+C1795,Boutique Moukagni Express,Boutique,Dakar,Sénégal,2025-04-20
+C1796,Ets Kouassi & Fils,Boutique,Yaoundé,Cameroun,2026-07-20
+C1797,Ets Diop Market,Boutique,Yaoundé,Cameroun,2022-09-08
+C1798,Alimentation Essono,Boutique,Dakar,Sénégal,2023-06-12
+C1799,Ets Mensah Market,Boutique,Dakar,Sénégal,2022-07-27
+C1800,Boutique Owono Plus,Boutique,Dakar,Sénégal,2022-07-30
+C1801,Comptoir Moukagni Center,Grossiste,Libreville,Gabon,2023-05-11
+C1802,Maison Okemba Plus,Non renseigné,Dakar,Sénégal,2026-03-10
+C1803,Supérette Diop Frères,Supermarché,Yaoundé,Cameroun,2026-03-24
+C1804,Boutique Ba,Boutique,Brazzaville,Congo,2023-05-04
+C1805,Maison Okemba & Fils,Boutique,Kinshasa,RDC,2023-03-14
+C1806,Maison Owono Frères,Boutique,Yaoundé,Cameroun,2025-09-19
+C1807,Boutique Lawson & Fils,Boutique,Dakar,Sénégal,2024-06-29
+C1808,Boutique Diop Market,Boutique,Brazzaville,Congo,2022-09-24
+C1809,Hôtel Mutombo Market,Hôtel-Restaurant,Yaoundé,Cameroun,2023-06-09
+C1810,Ets Ilunga,Boutique,Dakar,Sénégal,2023-05-01
+C1811,Comptoir Ondo Plus,Grossiste,Yaoundé,Cameroun,2022-10-31
+C1812,Maison Ekotto,Boutique,Kinshasa,RDC,2026-01-12
+C1813,Boutique Amedzro Center,Boutique,Lomé,Togo,2023-08-04
+C1814,Comptoir Mensah & Fils,Grossiste,Yaoundé,Cameroun,2024-01-20
+C1815,Hôtel Tshibanda Frères,Hôtel-Restaurant,Kinshasa,RDC,2024-02-28
+C1816,Hôtel Owono Market,Hôtel-Restaurant,Dakar,Sénégal,2023-01-17
+C1817,Restaurant Mbala,Hôtel-Restaurant,Kinshasa,RDC,2025-07-20
+C1818,Hôtel Tshibanda & Fils,Non renseigné,Yaoundé,Cameroun,2023-11-13
+C1819,Maison Bongo Center,Boutique,Lomé,Togo,2024-07-16
+C1820,Restaurant Essono Market,Hôtel-Restaurant,Kinshasa,RDC,2025-05-29
+C1821,Boutique Ndiaye,Boutique,Kinshasa,RDC,2023-04-03
+C1822,Supermarché Kpodar,Supermarché,Dakar,Sénégal,2025-09-18
+C1823,Restaurant Sow,Hôtel-Restaurant,Lomé,Togo,2023-05-30
+C1824,Maison Okemba,Non renseigné,Kinshasa,RDC,2023-05-21
+C1825,Ets Ndiaye Market,Boutique,Dakar,Sénégal,2024-10-30
+C1826,Boutique Kabila,Boutique,Kinshasa,RDC,2022-10-28
+C1827,Boutique Owono Center,Boutique,Dakar,Sénégal,2022-07-31
+C1828,Maison Okemba & Fils,Boutique,Yaoundé,Cameroun,2024-08-31
+C1829,Dépôt Ekotto Express,Grossiste,Kinshasa,RDC,2024-08-12
+C1830,Maison Mensah & Fils,Boutique,Yaoundé,Cameroun,2026-04-23
+C1831,Groupe Kabila Plus,Grossiste,Brazzaville,Congo,2023-09-10
+C1832,Alimentation Mutombo Center,Boutique,Libreville,Gabon,2026-05-29
+C1833,Dépôt Okemba & Fils,Grossiste,Dakar,Sénégal,2024-12-01
+C1834,Alimentation Massamba Market,Boutique,Dakar,Sénégal,2024-11-01
+C1835,Supérette Ilunga Center,Supermarché,Yaoundé,Cameroun,2023-05-03
+C1836,Comptoir Kabila,Grossiste,Yaoundé,Cameroun,2023-08-30
+C1837,Alimentation Sarr Market,Boutique,Kinshasa,RDC,2023-12-19
+C1838,Ets Amedzro Frères,Boutique,Kinshasa,RDC,2025-03-17
+C1839,Hôtel Ngoma,Hôtel-Restaurant,Dakar,Sénégal,2024-01-07
+C1840,Supermarché Atangana Frères,Supermarché,Kinshasa,RDC,2024-03-28
+C1841,Alimentation Lawson Plus,Boutique,Libreville,Gabon,2022-11-10
+C1842,Restaurant Nguema Frères,Hôtel-Restaurant,Libreville,Gabon,2026-02-03
+C1843,Boutique Sow & Fils,Boutique,Dakar,Sénégal,2025-07-20
+C1844,Restaurant Okemba Express,Hôtel-Restaurant,Brazzaville,Congo,2023-12-21
+C1845,Ets Kpodar Express,Non renseigné,Dakar,Sénégal,2023-04-18
+C1846,Maison Kpodar Frères,Boutique,Lomé,Togo,2024-02-11
+C1847,Maison Bongo Express,Boutique,Dakar,Sénégal,2024-10-26
+C1848,Alimentation Fall Market,Boutique,Lomé,Togo,2026-06-09
+C1849,Supermarché Owono Frères,Supermarché,Dakar,Sénégal,2023-04-24
+C1850,Restaurant Sow Center,Hôtel-Restaurant,Lomé,Togo,2026-02-01
+C1851,Supérette Mutombo & Fils,Supermarché,Dakar,Sénégal,2023-12-20
+C1852,Boutique Diop,Boutique,Brazzaville,Congo,2026-06-16
+C1853,Maison Okemba,Boutique,Brazzaville,Congo,2025-06-06
+C1854,Ets Ilunga & Fils,Boutique,Kinshasa,RDC,2025-03-03
+C1855,Alimentation Sarr & Fils,Boutique,Kinshasa,RDC,2023-07-21
+C1856,Ets Sow Plus,Boutique,Yaoundé,Cameroun,2023-09-13
+C1857,Maison Atangana Center,Non renseigné,Kinshasa,RDC,2024-06-04
+C1858,Restaurant Ayissi Express,Hôtel-Restaurant,Kinshasa,RDC,2025-09-06
+C1859,Alimentation Kabila Center,Boutique,Kinshasa,RDC,2023-08-24
+C1860,Boutique Massamba Frères,Boutique,Kinshasa,RDC,2024-12-04
+C1861,Groupe Mutombo,Grossiste,Brazzaville,Congo,2024-11-10
+C1862,Comptoir Fall Frères,Grossiste,Brazzaville,Congo,2023-08-12
+C1863,Hôtel Mensah,Hôtel-Restaurant,Yaoundé,Cameroun,2025-11-29
+C1864,Maison Sarr Market,Boutique,Lomé,Togo,2023-11-24
+C1865,Alimentation Mensah & Fils,Boutique,Yaoundé,Cameroun,2022-11-19
+C1866,Ets Bongo Express,Boutique,Libreville,Gabon,2023-06-26
+C1867,Supermarché Ayissi Express,Supermarché,Dakar,Sénégal,2023-08-15
+C1868,Ets Agbodjan Market,Boutique,Brazzaville,Congo,2022-08-26
+C1869,Boutique Ngoma,Non renseigné,Brazzaville,Congo,2024-04-16
+C1870,Ets Ba,Boutique,Dakar,Sénégal,2024-03-11
+C1871,Alimentation Kpodar Market,Boutique,Dakar,Sénégal,2024-06-11
+C1872,Boutique Essono Center,Boutique,Yaoundé,Cameroun,2024-09-28
+C1873,Ets Ekotto Market,Boutique,Yaoundé,Cameroun,2024-06-16
+C1874,Maison Ba Plus,Boutique,Libreville,Gabon,2026-05-28
+C1875,Boutique Massamba Express,Boutique,Dakar,Sénégal,2023-08-26
+C1876,Hôtel Ilunga Market,Hôtel-Restaurant,Lomé,Togo,2024-06-23
+C1877,Alimentation Ndiaye Frères,Boutique,Kinshasa,RDC,2022-08-05
+C1878,Ets Ilunga Express,Boutique,Dakar,Sénégal,2024-06-06
+C1879,Boutique Ba Frères,Boutique,Libreville,Gabon,2026-02-01
+C1880,Maison Ba Center,Boutique,Kinshasa,RDC,2022-08-04
+C1881,Ets Mabiala & Fils,Boutique,Dakar,Sénégal,2024-01-19
+C1882,Boutique Ndiaye & Fils,Boutique,Dakar,Sénégal,2024-12-10
+C1883,Boutique Ba Express,Boutique,Yaoundé,Cameroun,2022-10-09
+C1884,Boutique Mbala Plus,Boutique,Libreville,Gabon,2025-07-13
+C1885,Maison Owono Market,Boutique,Kinshasa,RDC,2023-08-13
+C1886,Boutique Ayissi Center,Boutique,Dakar,Sénégal,2022-10-20
+C1887,Alimentation Lawson Market,Boutique,Lomé,Togo,2023-03-31
+C1888,Supérette Lawson Market,Supermarché,Lomé,Togo,2026-02-27
+C1889,Alimentation Sarr Express,Boutique,Libreville,Gabon,2022-08-19
+C1890,Maison Massamba & Fils,Boutique,Kinshasa,RDC,2026-07-03
+C1891,Alimentation Kouassi,Boutique,Dakar,Sénégal,2025-04-25
+C1892,Supermarché Kabila Center,Supermarché,Yaoundé,Cameroun,2026-04-08
+C1893,Maison Mensah Center,Boutique,Libreville,Gabon,2024-11-20
+C1894,Maison Amedzro,Boutique,Brazzaville,Congo,2026-05-26
+C1895,Comptoir Atangana Plus,Grossiste,Yaoundé,Cameroun,2026-05-17
+C1896,Groupe Diop Frères,Grossiste,Lomé,Togo,2024-11-27
+C1897,Supérette Ndiaye Plus,Supermarché,Yaoundé,Cameroun,2022-11-16
+C1898,Ets Sow Center,Boutique,Libreville,Gabon,2024-05-19
+C1899,Boutique Okemba,Boutique,Yaoundé,Cameroun,2024-01-17
+C1900,Alimentation Amedzro Express,Boutique,Libreville,Gabon,2022-11-10
